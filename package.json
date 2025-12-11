@@ -1,0 +1,21 @@
+{
+  "name": "n8n-automation-platform",
+  "version": "1.0.0",
+  "description": "n8n-based workflow automation platform with custom UI",
+  "main": "backend/server.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "build": "cd backend && npm run build && cd ../frontend && npm run build",
+    "start": "node backend/server.js",
+    "test": "echo \"Test suite not configured yet\""
+  },
+  "keywords": ["n8n", "workflow", "automation", "integration"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
